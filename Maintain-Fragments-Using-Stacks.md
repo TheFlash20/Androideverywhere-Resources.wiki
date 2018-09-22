@@ -18,4 +18,3 @@ This is how hierarchy looks like:
 
 This is what we are going to develop
 
-<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/instagram_fragments.gif" width="250" height="400" />
