@@ -3,7 +3,7 @@ So Let's see how can we manage fragments using stacks.!
 
 Before I start just check the Awesome <a href="https://play.google.com/store/apps/details?id=com.instagram.android&amp;hl=en" target="_blank">Instagram</a>:
 
-<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/instagram_fragments.gif" width="250" height="400" />
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/instagram_fragments.gif" width="250" height="480" />
 
 Before we start, check the flow:>
 TAB HOME --&gt; Clicked on natgeo --&gt; Clicked on shark image --&gt; Shark image details screen
@@ -18,7 +18,7 @@ This is how hierarchy looks like:
 
 This is what we are going to develop
 
-<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/stacks_of_fragments.gif" alt="stacks_of_fragments_hierarchy" width="250" height="400" />
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/stacks_of_fragments.gif" alt="stacks_of_fragments_hierarchy" width="250" height="480" />
 
 In the example there are 5 tabs as:
 <strong>Tab Home | Tab Events | Tab Search | Tab Chat | Tab Profile</strong>
