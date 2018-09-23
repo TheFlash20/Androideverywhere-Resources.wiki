@@ -6,7 +6,7 @@ Many times when there is functionality to implement **drag n drop + swipe to dis
 I am going to explain the code part only for detail understanding please refer respected repos :)
 Let's get started
 
-<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/drag_n_drop.gif" width="250" height="400" />
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/drag_n_drop.gif" width="250" height="480" />
 
 [MainActivity (Github)](https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/DragSwipeWithRecyclerview/app/src/main/java/com/dragswipewithrecyclerview/activity/MainActivity.java)
 
@@ -76,11 +76,11 @@ public interface OnStartDragListener {
 
 **Swipe to undo**
 
-<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/swipe_to_undo.gif" width="250" height="400" />
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/swipe_to_undo.gif" width="250" height="480" />
 
 **Swipe to delete**
 
-<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/swipe_to_delete.gif" width="250" height="400" />
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/swipe_to_delete.gif" width="250" height="480" />
 
 [SimpleItemTouchHelperCallback (Github)](https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/DragSwipeWithRecyclerview/app/src/main/java/com/dragswipewithrecyclerview/dragndrop/SimpleItemTouchHelperCallback.java)
 
@@ -140,7 +140,7 @@ public void onChildDraw(Canvas c, RecyclerView recyclerView, RecyclerView.ViewHo
 ```
 When swipe to dismiss is done, blank space visible if adapter is not get refreshed. The reason is the view is being removed from list but data changes have not been notified. So view needs to be drawn. check same functionality in Gmail app.
 
-<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/gmail_swipe_to_delete.png" width="250" height="400" />
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/gmail_swipe_to_delete.png" width="250" height="480" />
 
 ```bash
 @Override
