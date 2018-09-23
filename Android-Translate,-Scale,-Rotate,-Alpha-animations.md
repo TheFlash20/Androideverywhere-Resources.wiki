@@ -50,3 +50,60 @@ There are 3 properties for rotation tween animation View.ROTATION, View.ROTATION
 
 <img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/rotate_y.gif" width="250" height="120" />
 
+```bash
+ObjectAnimator animRotationClockwise,animRotationAntiClockwise,animRotationX,animRotationY;
+
+private void initAnimRotationClockwise(View view) {
+	animRotationClockwise = ObjectAnimator.ofFloat(view,View.ROTATION, 0f, 360f);
+	setAnimValues(animRotationClockwise,activity.getResources().getInteger(R.integer.anim_duration_slow),ValueAnimator.RESTART);
+}
+
+private void initAnimRotationCounterClockwise(View view) {
+	animRotationAntiClockwise = ObjectAnimator.ofFloat(view,View.ROTATION,360f, 0f);
+	setAnimValues(animRotationAntiClockwise,activity.getResources().getInteger(R.integer.anim_duration_slow),ValueAnimator.RESTART);
+}
+
+private void initAnimRotationX(View view) {
+	animRotationX = ObjectAnimator.ofFloat(view,View.ROTATION_X, 0f, 360f);
+	setAnimValues(animRotationX,activity.getResources().getInteger(R.integer.anim_duration_slow),ValueAnimator.RESTART);
+}
+
+private void initAnimRotationY(View view) {
+	animRotationY = ObjectAnimator.ofFloat(view,View.ROTATION_Y, 0f, 360f);
+	setAnimValues(animRotationY,activity.getResources().getInteger(R.integer.anim_duration_slow),ValueAnimator.RESTART);
+}
+
+public void setAnimValues(ObjectAnimator objectAnimator,int duration,int repeatMode)
+{
+       objectAnimator.setDuration(duration);
+       objectAnimator.setRepeatCount(ValueAnimator.INFINITE);
+       objectAnimator.setRepeatMode(repeatMode);
+        objectAnimator.setInterpolator(new LinearInterpolator());
+}
+```
+There are 4 parameters to be passed in ObjectAnimator.ofFloat() - 1. view to passed, 2. property, 3. start angle 4. end angle respectively.
+
+**Scale**
+
+Scale tween animation is used to scale view. There are 2 properties View.SCALE_X, View.SCALE_Y to scale the view
+
+**Scale from the corners**
+
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/scale_from_corner.gif" width="250" height="150" />
+
+**Scale by making ScaleX or ScaleY same**
+
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/scale_x_y_same.gif" width="250" height="380" />
+
+
+**Scale (Zoom in and Zoom out)**
+
+<img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/scale_zoom_in_out.gif" width="250" height="150" />
+
+**Alpha**
+
+By controlling alpha level of object view can be animated as fade in and fade out.
+
+Download code @
+
+[Translate, Scale, Rotate, Alpha animations](https://github.com/TheFlash20/Androideverywhere-Resources)
