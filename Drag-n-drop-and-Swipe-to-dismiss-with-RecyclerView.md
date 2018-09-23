@@ -36,6 +36,7 @@ public void onItemPositionChange(int fromPosition, int toPosition) {
 ```
 
 This is how hierarchy looks like:
+
 <img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/drag_n_drop_hierarchy.png" alt="stacks_of_fragments_hierarchy" width="420" height="700" />
 
 There are 3 interfaces used:
@@ -73,7 +74,7 @@ public interface OnStartDragListener {
 
 **ItemTouchHelper.SimpleCallback** enables basic Drag n drop + Swipe to dismiss in RecyclerView. In code SimpleItemTouchHelperCallback class extends above call back
 
-Swipe to undo
+**Swipe to undo**
 
 <img src="https://github.com/TheFlash20/Androideverywhere-Resources/blob/master/AllMedia/swipe_to_undo.gif" width="250" height="400" />
 
